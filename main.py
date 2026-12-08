@@ -1,1 +1,1 @@
-print( "hallo friend" )
+print( "hallo frien" )
